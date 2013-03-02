@@ -8,5 +8,7 @@ Lech Madeyski (http://madeyski.e-informatyka.pl/), Wroclaw University of Technol
 
 Marek Majchrzak
 
-## GitHub repo: https://github.com/ImpressiveCode/ic-depress
+## GitHub repo: 
+
+https://github.com/ImpressiveCode/ic-depress
 
