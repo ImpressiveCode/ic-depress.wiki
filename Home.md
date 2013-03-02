@@ -3,7 +3,10 @@
 **DePress = Defect Prediction in Software Systems**
 
 ## Coordinators:
+
 Lech Madeyski (http://madeyski.e-informatyka.pl/), Wroclaw University of Technology
+
 Marek Majchrzak
-GitHub repo: https://github.com/ImpressiveCode/ic-depress
+
+## GitHub repo: https://github.com/ImpressiveCode/ic-depress
 
