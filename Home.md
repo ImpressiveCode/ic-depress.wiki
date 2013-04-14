@@ -6,9 +6,8 @@
 
 Lech Madeyski (http://madeyski.e-informatyka.pl/), Wroclaw University of Technology
 
-Marek Majchrzak
+Marek Majchrzak, Wroclaw University of Technology
 
 ## GitHub repo: 
 
 https://github.com/ImpressiveCode/ic-depress
-
