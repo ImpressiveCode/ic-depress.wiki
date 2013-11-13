@@ -1,18 +1,15 @@
-### 1. Downloading Knime Desktop:
-***
+## 1. Downloading Knime Desktop:
+
 1. To download Knime, go to address: [http://www.knime.org/knime-desktop-sdk-download](http://www.knime.org/knime-desktop-sdk-download)
 2. Fill necessary fields and then click Submit & Download button
-
 [image]
-
 3. Next click [KNIME SDK for Windows 32bit (self-extracting archive)](http://www.knime.org/downloads/sdk/win32exe)
 4. Accept terms and conditions by selecting checkbox "I accept the Terms and Conditions" and then click Download SDK (Win32) button.
 
 [image]
 
+## 2. Knime SDK Installation:
 
-### 2. Knime SDK Installation:
-***
 1. Unzip downloaded file to any directory for which you have write permissions, or run it as administrator.
 2. Clone somewhere DePreSS repository from: https://github.com/ImpressiveCode/ic-depress.git
 3. Run eclipse.exe
