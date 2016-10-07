@@ -4,9 +4,9 @@
 
 ## Coordinators:
 
-Lech Madeyski (http://madeyski.e-informatyka.pl/), Wroclaw University of Technology
+Lech Madeyski (http://madeyski.e-informatyka.pl/), Wroclaw University of Science and Technology
 
-Marek Majchrzak, Wroclaw University of Technology
+Marek Majchrzak, Wroclaw University of Science and Technology
 
 ## GitHub repo: 
 
